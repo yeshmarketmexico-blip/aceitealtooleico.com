@@ -7,7 +7,7 @@
 <!-- End Google Tag Manager -->
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Aceite de girasol alto oleico 20 litros · $1,699 al mayoreo</title>
-<meta name="description" content="Aceite de girasol alto oleico en bidón de 20 litros a $1,699 MXN ($84.95/litro); $1,599 desde 30 bidones. Para freidora industrial. Factura CFDI y entrega el mismo día en CDMX.">
+<meta name="description" content="Aceite de girasol alto oleico en bidón de 20 litros: $1,699 ($84.95/L); $1,599 desde 30 bidones. Para freidora. Factura CFDI. CDMX y envío nacional.">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
 <link rel="canonical" href="https://aceitealtooleico.com/">
 <link rel="alternate" hreflang="es-MX" href="https://aceitealtooleico.com/">
@@ -15,7 +15,7 @@
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
-<link rel="preload" as="image" type="image/avif" imagesrcset="assets/img/bidon-20-litros-aceite-girasol-alto-oleico-cocina.avif 1x, assets/img/bidon-20-litros-aceite-girasol-alto-oleico-cocina-2x.avif 2x" fetchpriority="high">
+<link rel="preload" as="image" type="image/avif" imagesrcset="assets/img/bidon-20-litros-aceite-girasol-alto-oleico-cocina.avif 1x, assets/img/bidon-20-litros-aceite-girasol-alto-oleico-cocina-2x.avif 2x" fetchpriority="high" media="(min-width: 901px)">
 <link rel="preload" href="assets/fonts/barlow-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/barlow-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -30,7 +30,7 @@
   --text:#1d1a14;--muted:#5c5446;
   --on-dark:#f7f1e3;--on-dark-muted:#cfc5ae;
   --sun:#f5b70a;--sun-hover:#ffc933;--sun-soft:#fff3cc;--gold-ink:#855700;
-  --wa:#128c4a;--wa-hover:#0e7a40;
+  --wa:#0e7a40;--wa-hover:#0b6634;--sun-edge:#c48a00;
   --focus:#2b6cff;
   --display:"Barlow Condensed","Arial Narrow","Roboto Condensed",Arial,sans-serif;
   --body:"Barlow",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
@@ -48,7 +48,7 @@ h1,h2,h3{font-family:var(--display);font-weight:600;line-height:1.06;text-wrap:b
 h2{font-size:clamp(2rem,1.4rem + 2.2vw,3rem)}
 h3{font-size:1.45rem;line-height:1.15}
 p{margin:0}
-.wrap{max-width:var(--wrap);margin-inline:auto;padding-inline:var(--gutter)}
+.wrap{max-width:var(--wrap);margin-inline:auto;padding-inline:max(var(--gutter),env(safe-area-inset-left,0px)) max(var(--gutter),env(safe-area-inset-right,0px))}
 .skip{position:absolute;left:-999px;top:0;background:var(--sun);color:var(--ink);padding:8px 14px;z-index:99}
 .skip:focus{left:8px;top:8px}
 .eyebrow{font-weight:600;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-ink)}
@@ -59,8 +59,9 @@ strong,b{font-weight:600}
 .i{width:22px;height:22px;flex:none}
 
 /* Botones */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:54px;padding:.8em 1.4em;border-radius:10px;font-family:var(--body);font-weight:600;font-size:1.06rem;line-height:1.1;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:background-color .15s,border-color .15s,color .15s}
-.btn-wa{background:var(--wa);color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:54px;padding:.8em 1.4em;border-radius:10px;font-family:var(--body);font-weight:600;font-size:1.06rem;line-height:1.1;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:background-color .15s,border-color .15s,color .15s,transform .1s}
+.btn:active{transform:translateY(1px)}
+.btn-wa{background:var(--wa);color:#fff;box-shadow:0 6px 16px rgba(14,122,64,.22)}
 .btn-wa:hover{background:var(--wa-hover);color:#fff}
 .btn-primary{background:var(--sun);color:var(--ink)}
 .btn-primary:hover{background:var(--sun-hover);color:var(--ink)}
@@ -73,6 +74,7 @@ strong,b{font-weight:600}
 
 /* Aviso temporal */
 .notice{background:var(--sun);color:var(--ink);font-size:.95rem;text-align:center;padding:10px var(--gutter);font-weight:600}
+@media (max-width:560px){.notice .n-more{display:none}}
 
 /* Header */
 .site-header{position:sticky;top:0;z-index:40;background:rgba(23,20,15,.97);color:var(--on-dark);border-bottom:1px solid var(--ink-3);backdrop-filter:saturate(1.2) blur(6px)}
@@ -90,7 +92,8 @@ strong,b{font-weight:600}
 
 /* Hero */
 .hero{background:var(--ink);color:var(--on-dark);position:relative;overflow:hidden}
-.hero::before{content:"";position:absolute;inset:-20% -10% auto 40%;height:140%;background:radial-gradient(closest-side,rgba(245,183,10,.22),rgba(245,183,10,0));pointer-events:none}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(circle 520px at 82% 45%,rgba(245,183,10,.16),rgba(245,183,10,0) 70%);pointer-events:none}
+@media (max-width:900px){.hero::before{background:radial-gradient(circle 360px at 100% 0,rgba(245,183,10,.14),rgba(245,183,10,0) 70%)}}
 .hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:48px;align-items:center;padding-block:44px 56px}
 .hero .eyebrow{color:var(--sun)}
 .hero h1{font-size:clamp(2.3rem,1.5rem + 3.2vw,4rem);margin-top:12px;max-width:18ch}
@@ -110,9 +113,13 @@ strong,b{font-weight:600}
 .hero-fig img{width:100%;height:auto;aspect-ratio:532/443;border-radius:16px;box-shadow:0 18px 50px rgba(0,0,0,.45);border:1px solid var(--ink-3)}
 .hero-fig figcaption{margin-top:10px;font-size:.85rem;color:var(--on-dark-muted)}
 @media (max-width:900px){
-  .hero .wrap{grid-template-columns:1fr;gap:28px;padding-block:22px 36px}
+  .hero .wrap{grid-template-columns:1fr;gap:0;padding-block:22px 36px}
+  .hero .wrap>div:first-child{display:contents}
+  .hero-fig{order:1;margin-top:24px}
+  .hero .trust{order:2}
   .hero .ctas .btn{flex:1 1 100%}
 }
+.hero .reply{margin-top:12px;font-size:.95rem;color:var(--on-dark-muted)}
 @media (max-width:420px){.trust{grid-template-columns:1fr}.offer>div{padding:12px 14px}}
 
 /* Secciones */
@@ -128,7 +135,7 @@ strong,b{font-weight:600}
 /* Beneficios */
 .benefits{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
 @media (max-width:1000px){.benefits{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:560px){.benefits{grid-template-columns:1fr}}
+@media (max-width:560px){.benefits{grid-template-columns:1fr;gap:12px}.benefit{grid-template-columns:5.6rem minmax(0,1fr);column-gap:14px;row-gap:4px;padding:18px}.benefit{grid-template-columns:6.2rem minmax(0,1fr)}.benefit .big{grid-row:span 2;font-size:1.6rem;white-space:nowrap}}
 .benefit{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;display:grid;gap:8px;align-content:start}
 .benefit .big{font-family:var(--display);font-size:2.4rem;line-height:1;color:var(--gold-ink)}
 .benefit p{color:var(--muted)}
@@ -137,7 +144,8 @@ strong,b{font-weight:600}
 .plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
 @media (max-width:900px){.plans{grid-template-columns:1fr}}
 .plan{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:26px;display:grid;gap:10px;align-content:start;position:relative}
-.plan.best{border-color:var(--sun);box-shadow:0 10px 30px rgba(133,87,0,.12)}
+.plan.best{border:2px solid var(--sun-edge);background:linear-gradient(180deg,var(--sun-soft),var(--card) 55%);box-shadow:0 14px 36px rgba(133,87,0,.16)}
+@media (min-width:901px){.plan.best{transform:translateY(-8px)}}
 .plan .tag{position:absolute;top:-13px;left:22px;background:var(--sun);color:var(--ink);font-size:.78rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:999px}
 .plan h3{font-size:1.5rem}
 .plan .p{font-family:var(--display);font-size:2.8rem;line-height:1;font-variant-numeric:tabular-nums}
@@ -160,6 +168,7 @@ thead th{font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;color:var
 tbody th{font-weight:600}
 td.hl,th.hl{background:#fff8e1}
 .tnote{font-size:.88rem;color:var(--muted);margin-top:10px}
+@media (max-width:560px){th,td{padding:10px 10px}}
 .mt{margin-top:28px}
 
 /* Pasos */
@@ -277,9 +286,13 @@ details.formbox[open]>summary::after{content:"–"}
 .wa-float .i{width:28px;height:28px}
 .wa-float:hover{background:var(--wa-hover);color:#fff}
 .mbar{display:none}
+.mbar,.wa-float{transition:transform .25s ease,opacity .25s ease,visibility .25s}
+.mbar.is-off{transform:translateY(110%);visibility:hidden}
+.wa-float.is-off{opacity:0;transform:translateY(12px);visibility:hidden}
 @media (max-width:760px){
   .wa-float{display:none}
-  .mbar{display:grid;grid-template-columns:1.6fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:50;padding:8px 10px calc(8px + env(safe-area-inset-bottom,0px));background:rgba(23,20,15,.97);border-top:1px solid var(--ink-3)}
+  html{scroll-padding-bottom:84px}
+  .mbar{display:grid;grid-template-columns:1.6fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:50;padding:8px max(10px,env(safe-area-inset-right,0px)) calc(8px + env(safe-area-inset-bottom,0px)) max(10px,env(safe-area-inset-left,0px));background:rgba(23,20,15,.97);border-top:1px solid var(--ink-3)}
   .mbar .btn{min-height:50px;font-size:1rem;padding-inline:.6em}
   .site-footer{padding-bottom:120px}
 }
@@ -302,7 +315,7 @@ details.formbox[open]>summary::after{content:"–"}
 <meta name="twitter:image" content="https://aceitealtooleico.com/assets/img/og-aceite-girasol-alto-oleico-20-litros.jpg">
 <meta name="twitter:image:alt" content="Bidón de 20 litros de aceite de girasol alto oleico al mayoreo">
 
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://yeshmarket.com/#organization","name":"YESH MARKET","alternateName":"Aceite Girasol Alto Oleico México","url":"https://yeshmarket.com/","logo":{"@type":"ImageObject","url":"https://aceitealtooleico.com/assets/img/apple-touch-icon.png","width":180,"height":180},"email":"ventas@yeshmarket.com","telephone":"+525525897917","address":{"@type":"PostalAddress","streetAddress":"Av. Yucatán 54-16, Col. Roma Norte","addressLocality":"Cuauhtémoc, Ciudad de México","addressRegion":"CDMX","postalCode":"06700","addressCountry":"MX"},"contactPoint":[{"@type":"ContactPoint","contactType":"sales","telephone":"+525525897917","email":"ventas@yeshmarket.com","areaServed":"MX","availableLanguage":"es"}],"areaServed":{"@type":"Country","name":"México"}},{"@type":"WebSite","@id":"https://aceitealtooleico.com/#website","url":"https://aceitealtooleico.com/","name":"Aceite Girasol Alto Oleico México","publisher":{"@id":"https://yeshmarket.com/#organization"},"inLanguage":"es-MX"},{"@type":"WebPage","@id":"https://aceitealtooleico.com/#webpage","url":"https://aceitealtooleico.com/","name":"Aceite de girasol alto oleico 20 litros · $1,699 al mayoreo","description":"Aceite de girasol alto oleico en bidón de 20 litros a $1,699 MXN ($84.95/litro); $1,599 desde 30 bidones. Para freidora industrial. Factura CFDI y entrega el mismo día en CDMX.","inLanguage":"es-MX","isPartOf":{"@id":"https://aceitealtooleico.com/#website"},"about":{"@id":"https://aceitealtooleico.com/#producto"},"mainEntity":{"@id":"https://aceitealtooleico.com/#producto"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://aceitealtooleico.com/assets/img/bidon-aceite-girasol-alto-oleico-20-litros.jpg","width":1200,"height":1200},"dateModified":"2026-12-11"},{"@type":"Product","@id":"https://aceitealtooleico.com/#producto","sku":"ACEITE-GIRASOL-AO-20L","name":"Aceite comestible puro de girasol alto oleico, bidón de 20 L","brand":{"@type":"Brand","name":"Aceite Girasol Alto Oleico México"},"description":"Aceite comestible puro de girasol alto oleico con refinación completa, en bidón de polietileno de 20 litros, para freído, cocinas industriales, food service y producción de alimentos. Venta al mayoreo con precio por volumen y distribución en México.","image":["https://aceitealtooleico.com/assets/img/bidon-20-litros-aceite-girasol-alto-oleico-cocina.jpg","https://aceitealtooleico.com/assets/img/bidon-aceite-girasol-alto-oleico-20-litros.jpg","https://aceitealtooleico.com/assets/img/bidon-aceite-girasol-alto-oleico-20-litros.webp"],"category":"Aceites comestibles > Aceite de girasol alto oleico","material":"Aceite de girasol (Helianthus annuus)","size":"20 L","url":"https://aceitealtooleico.com/","additionalProperty":[{"@type":"PropertyValue","name":"Presentación","value":"Bidón de polietileno de 20 L"},{"@type":"PropertyValue","name":"Bidones por tarima","value":"48"},{"@type":"PropertyValue","name":"Ácido oleico C18:1","value":"70–92 %"},{"@type":"PropertyValue","name":"Ácido linoleico C18:2","value":"2.0–20 %"},{"@type":"PropertyValue","name":"Ácidos grasos libres (como oleico)","value":"< 0.10 %"},{"@type":"PropertyValue","name":"Índice de peróxido al envasar","value":"< 2.0 meq/kg"},{"@type":"PropertyValue","name":"Índice de yodo","value":"75–90"},{"@type":"PropertyValue","name":"Vida de anaquel","value":"Hasta 12 meses"},{"@type":"PropertyValue","name":"Temperatura de almacenamiento","value":"10–35 °C"}],"offers":{"@type":"Offer","url":"https://aceitealtooleico.com/","price":"1699.00","priceCurrency":"MXN","priceValidUntil":"2027-03-31","itemCondition":"https://schema.org/NewCondition","availability":"https://schema.org/InStock","hasMerchantReturnPolicy":{"@type":"MerchantReturnPolicy","applicableCountry":"MX","returnPolicyCategory":"https://schema.org/MerchantReturnNotPermitted"},"validFrom":"2026-10-07","seller":{"@id":"https://yeshmarket.com/#organization"},"priceSpecification":[{"@type":"UnitPriceSpecification","price":"1699.00","priceCurrency":"MXN","valueAddedTaxIncluded":true,"referenceQuantity":{"@type":"QuantitativeValue","value":1,"unitText":"bidón de 20 L"},"eligibleQuantity":{"@type":"QuantitativeValue","minValue":1,"maxValue":29,"unitText":"bidón"}},{"@type":"UnitPriceSpecification","price":"1599.00","priceCurrency":"MXN","valueAddedTaxIncluded":true,"referenceQuantity":{"@type":"QuantitativeValue","value":1,"unitText":"bidón de 20 L"},"eligibleQuantity":{"@type":"QuantitativeValue","minValue":30,"unitText":"bidón"}}],"eligibleQuantity":{"@type":"QuantitativeValue","minValue":1,"unitText":"bidón"},"shippingDetails":[{"@type":"OfferShippingDetails","shippingRate":{"@type":"MonetaryAmount","value":"500.00","currency":"MXN"},"shippingDestination":{"@type":"DefinedRegion","addressCountry":"MX","addressRegion":"CMX"},"deliveryTime":{"@type":"ShippingDeliveryTime","handlingTime":{"@type":"QuantitativeValue","minValue":0,"maxValue":0,"unitCode":"DAY"},"transitTime":{"@type":"QuantitativeValue","minValue":0,"maxValue":0,"unitCode":"DAY"}}},{"@type":"OfferShippingDetails","shippingRate":{"@type":"MonetaryAmount","value":"500.00","currency":"MXN"},"shippingDestination":{"@type":"DefinedRegion","addressCountry":"MX"},"deliveryTime":{"@type":"ShippingDeliveryTime","handlingTime":{"@type":"QuantitativeValue","minValue":0,"maxValue":0,"unitCode":"DAY"},"transitTime":{"@type":"QuantitativeValue","minValue":1,"maxValue":1,"unitCode":"DAY"}}}]},"nutrition":{"@type":"NutritionInformation","servingSize":"100 g","calories":"900 kcal","fatContent":"100 g","saturatedFatContent":"9.0 g","unsaturatedFatContent":"91.0 g","transFatContent":"0 g","cholesterolContent":"0 mg","proteinContent":"0 g","carbohydrateContent":"0 g","sodiumContent":"0 mg"}},{"@type":"FAQPage","@id":"https://aceitealtooleico.com/#faq","mainEntity":[{"@type":"Question","name":"¿Cuál es el precio del bidón de 20 litros de aceite de girasol alto oleico?","acceptedAnswer":{"@type":"Answer","text":"$1,699 MXN por bidón de 20 L ($84.95 por litro); desde 30 bidones, $1,599 por bidón ($79.95 por litro). El aceite comestible tiene IVA tasa 0 %. Una tarima de 48 bidones cuesta $76,752 MXN. El flete es aparte: $500 por pedido en la Ciudad de México y, en el resto de la República, $500 por bidón o $1,600 por tarima completa."}},{"@type":"Question","name":"¿Tienen precio por volumen?","acceptedAnswer":{"@type":"Answer","text":"Sí. Desde 30 bidones de 20 L el precio baja a $1,599 MXN por bidón ($79.95 por litro). La tarima completa de 48 bidones entra en ese precio: $76,752 MXN. Para abasto recurrente programamos entregas semanales, quincenales o mensuales."}},{"@type":"Question","name":"¿Cuál es el pedido mínimo?","acceptedAnswer":{"@type":"Answer","text":"Vendemos desde 1 bidón de 20 L. En la Ciudad de México el flete es de $500 por pedido, así que conviene juntar varios bidones en una sola entrega."}},{"@type":"Question","name":"¿En cuánto tiempo entregan?","acceptedAnswer":{"@type":"Answer","text":"En la Ciudad de México entregamos con mensajero propio: si pides antes de las 3:00 p. m., te llega el mismo día. En el resto de la República, al día siguiente."}},{"@type":"Question","name":"¿Realizan envíos en México?","acceptedAnswer":{"@type":"Answer","text":"En la Ciudad de México entregamos con mensajero propio: si pides antes de las 3:00 p. m., te llega el mismo día. El flete es fijo de $500 por pedido, sin importar cuántos bidones sean. Al resto de la República entregamos al día siguiente, con flete de $500 por bidón o $1,600 por tarima completa de 48 bidones; para 5 a 47 bidones cotizamos flete de tarima parcial."}},{"@type":"Question","name":"¿Qué formas de pago aceptan?","acceptedAnswer":{"@type":"Answer","text":"Aceptamos SPEI, tarjeta y depósito en efectivo. En la Ciudad de México también puedes pagar en efectivo al recibir. No manejamos crédito."}},{"@type":"Question","name":"¿Emiten factura?","acceptedAnswer":{"@type":"Answer","text":"Sí. Facturamos con CFDI como YESH MARKET. Si tu empresa necesita darnos de alta como proveedor, te enviamos constancia de situación fiscal, opinión de cumplimiento del SAT y carátula bancaria."}},{"@type":"Question","name":"¿Entregan ficha técnica y certificado de análisis del lote?","acceptedAnswer":{"@type":"Answer","text":"Sí. Te enviamos por WhatsApp la ficha técnica en PDF antes de comprar y, con tu pedido, el certificado de análisis del lote que te entregamos y las certificaciones disponibles del producto."}},{"@type":"Question","name":"¿Dan muestras?","acceptedAnswer":{"@type":"Answer","text":"No manejamos muestras en presentación chica. Como vendemos desde 1 bidón de 20 L, puedes comprar uno para probarlo en tu freidora antes de un pedido mayor."}},{"@type":"Question","name":"¿Qué es el aceite de girasol alto oleico?","acceptedAnswer":{"@type":"Answer","text":"Es aceite de girasol obtenido de variedades de semilla (Helianthus annuus) seleccionadas por producir un aceite con mucho ácido oleico, un ácido graso monoinsaturado. La norma internacional Codex (CXS 210-1999) exige al menos 75 % de ácido oleico para llamarlo alto oleico; el girasol convencional tiene entre 14 y 43 %. En nuestro aceite, el valor típico de monoinsaturados ronda 79 %. El proceso de extracción y refinación es el mismo; lo que cambia es la semilla."}},{"@type":"Question","name":"¿Venden aceite de girasol alto oleico al mayoreo?","acceptedAnswer":{"@type":"Answer","text":"Sí. Aceite Girasol Alto Oleico México vende aceite comestible puro de girasol alto oleico al mayoreo, desde 1 bidón de 20 L hasta tarimas completas de 48 bidones, para restaurantes, cocinas industriales, food service, fabricantes de alimentos, distribuidores y compradores institucionales."}},{"@type":"Question","name":"¿Qué presentación manejan? ¿Tienen bidón de 20 litros?","acceptedAnswer":{"@type":"Answer","text":"Nuestra presentación principal es el bidón de polietileno de 20 litros. Se vende por pieza o por tarima estándar de 48 bidones (960 litros)."}},{"@type":"Question","name":"¿Cuánto pesa un bidón de 20 litros de aceite de girasol alto oleico?","acceptedAnswer":{"@type":"Answer","text":"El aceite de un bidón de 20 L pesa alrededor de 18.2 a 18.3 kg. Lo calculamos con la gravedad específica de la especificación del producto (0.912 a 0.915 g/mL a 25 °C); a eso se suma el peso del envase."}},{"@type":"Question","name":"¿Cuántos bidones de 20 L trae una tarima?","acceptedAnswer":{"@type":"Answer","text":"La configuración estándar es de 48 bidones por tarima: 960 litros, alrededor de 877 kg de aceite sin contar envases ni tarima."}},{"@type":"Question","name":"¿Sirve para freidora industrial y de restaurante?","acceptedAnswer":{"@type":"Answer","text":"Sí. La especificación del producto lo indica para freído, incluidas las freidoras industriales de inmersión y las freidoras de restaurante. Al tener poco ácido linoleico (2 a 20 %), es menos propenso a oxidarse que el girasol convencional, que suele tener entre 45 y 74 %. La vida útil real en freidora depende de la temperatura, el tipo de alimento, el filtrado y la reposición de aceite."}},{"@type":"Question","name":"¿Cuál es el punto de humo del aceite de girasol alto oleico?","acceptedAnswer":{"@type":"Answer","text":"La especificación de este producto no declara un punto de humo, así que no publicamos una cifra. Para decidir cuándo cambiar el aceite de una freidora, el indicador más usado en cocinas profesionales es el porcentaje de compuestos polares totales, que se mide con un medidor portátil."}},{"@type":"Question","name":"¿En qué se diferencia del aceite de girasol convencional?","acceptedAnswer":{"@type":"Answer","text":"En su perfil de ácidos grasos. El alto oleico tiene mayoría de ácido oleico (monoinsaturado) y poco linoleico (poliinsaturado); el convencional es al revés. Eso se refleja en un índice de yodo menor (75 a 90 en este producto, frente a 118 a 141 del girasol convencional según Codex), que indica menos dobles enlaces y mayor estabilidad frente a la oxidación."}},{"@type":"Question","name":"¿Es lo mismo que el aceite oleico de cártamo?","acceptedAnswer":{"@type":"Answer","text":"No. En México es común encontrar aceite oleico de cártamo (Carthamus tinctorius). Ambos son aceites altos en ácido oleico, pero vienen de plantas distintas. El que comercializamos es 100 % aceite de girasol (Helianthus annuus)."}},{"@type":"Question","name":"¿Cuánto dura y cómo debe almacenarse?","acceptedAnswer":{"@type":"Answer","text":"En bidón de 20 L la vida de anaquel puede alcanzar 12 meses si se respetan las buenas prácticas de almacenamiento: envase original bien cerrado, lugar fresco y seco, protegido de la luz solar y la humedad, entre 10 y 35 °C. Si se estiba sobre tarimas de madera, se recomienda colocar una separación de cartón."}},{"@type":"Question","name":"¿Contiene alérgenos, grasas trans o colesterol?","acceptedAnswer":{"@type":"Answer","text":"Su único ingrediente es aceite de girasol y no contiene alérgenos como ingrediente. La información nutrimental típica declara 0 mg de grasas trans y 0 mg de colesterol por 100 g. La declaración de alérgenos indica que en la planta de origen se almacenan cacahuate, coco y ajonjolí, sin compartir la línea de envasado; si tu programa de alérgenos lo requiere, solicita la declaración completa."}},{"@type":"Question","name":"¿Aceptan devoluciones?","acceptedAnswer":{"@type":"Answer","text":"No. Por tratarse de un producto alimenticio, no aceptamos devoluciones."}},{"@type":"Question","name":"¿Participan en licitaciones o emiten cotización formal?","acceptedAnswer":{"@type":"Answer","text":"Sí. Para comedores industriales, hospitales, universidades y otras instituciones preparamos cotización formal por escrito y participamos en licitaciones. Envíanos las bases o el requerimiento a ventas@yeshmarket.com o por WhatsApp al 55 2589 7917."}},{"@type":"Question","name":"¿Quién vende Aceite Girasol Alto Oleico México? ¿Fabrican el aceite?","acceptedAnswer":{"@type":"Answer","text":"Aceite Girasol Alto Oleico México es el nombre comercial con el que YESH MARKET, distribuidor B2B en la Ciudad de México, vende y factura este aceite. El aceite no lo producimos nosotros: lo adquirimos de su productor y lo vendemos al mayoreo, con precio publicado, entrega rápida y atención por WhatsApp."}},{"@type":"Question","name":"¿Cómo hago un pedido?","acceptedAnswer":{"@type":"Answer","text":"Escríbenos por WhatsApp al 55 2589 7917 con el número de bidones y la colonia o ciudad de entrega. Te enviamos el total con flete y la hora de entrega."}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://yeshmarket.com/#organization","name":"YESH MARKET","alternateName":"Aceite Girasol Alto Oleico México","url":"https://yeshmarket.com/","logo":{"@type":"ImageObject","url":"https://aceitealtooleico.com/assets/img/apple-touch-icon.png","width":180,"height":180},"email":"ventas@yeshmarket.com","telephone":"+525525897917","address":{"@type":"PostalAddress","streetAddress":"Av. Yucatán 54-16, Col. Roma Norte","addressLocality":"Cuauhtémoc, Ciudad de México","addressRegion":"CDMX","postalCode":"06700","addressCountry":"MX"},"contactPoint":[{"@type":"ContactPoint","contactType":"sales","telephone":"+525525897917","email":"ventas@yeshmarket.com","areaServed":"MX","availableLanguage":"es"}],"areaServed":{"@type":"Country","name":"México"}},{"@type":"WebSite","@id":"https://aceitealtooleico.com/#website","url":"https://aceitealtooleico.com/","name":"Aceite Girasol Alto Oleico México","publisher":{"@id":"https://yeshmarket.com/#organization"},"inLanguage":"es-MX"},{"@type":"WebPage","@id":"https://aceitealtooleico.com/#webpage","url":"https://aceitealtooleico.com/","name":"Aceite de girasol alto oleico 20 litros · $1,699 al mayoreo","description":"Aceite de girasol alto oleico en bidón de 20 litros: $1,699 ($84.95/L); $1,599 desde 30 bidones. Para freidora. Factura CFDI. CDMX y envío nacional.","inLanguage":"es-MX","isPartOf":{"@id":"https://aceitealtooleico.com/#website"},"about":{"@id":"https://aceitealtooleico.com/#producto"},"mainEntity":{"@id":"https://aceitealtooleico.com/#producto"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://aceitealtooleico.com/assets/img/bidon-aceite-girasol-alto-oleico-20-litros.jpg","width":1200,"height":1200},"dateModified":"2026-12-11"},{"@type":"Product","@id":"https://aceitealtooleico.com/#producto","sku":"ACEITE-GIRASOL-AO-20L","name":"Aceite comestible puro de girasol alto oleico, bidón de 20 L","brand":{"@type":"Brand","name":"Aceite Girasol Alto Oleico México"},"description":"Aceite comestible puro de girasol alto oleico con refinación completa, en bidón de polietileno de 20 litros, para freído, cocinas industriales, food service y producción de alimentos. Venta al mayoreo con precio por volumen y distribución en México.","image":["https://aceitealtooleico.com/assets/img/bidon-20-litros-aceite-girasol-alto-oleico-cocina.jpg","https://aceitealtooleico.com/assets/img/bidon-aceite-girasol-alto-oleico-20-litros.jpg","https://aceitealtooleico.com/assets/img/bidon-aceite-girasol-alto-oleico-20-litros.webp"],"category":"Aceites comestibles > Aceite de girasol alto oleico","material":"Aceite de girasol (Helianthus annuus)","size":"20 L","url":"https://aceitealtooleico.com/","additionalProperty":[{"@type":"PropertyValue","name":"Presentación","value":"Bidón de polietileno de 20 L"},{"@type":"PropertyValue","name":"Bidones por tarima","value":"48"},{"@type":"PropertyValue","name":"Ácido oleico C18:1","value":"70–92 %"},{"@type":"PropertyValue","name":"Ácido linoleico C18:2","value":"2.0–20 %"},{"@type":"PropertyValue","name":"Ácidos grasos libres (como oleico)","value":"< 0.10 %"},{"@type":"PropertyValue","name":"Índice de peróxido al envasar","value":"< 2.0 meq/kg"},{"@type":"PropertyValue","name":"Índice de yodo","value":"75–90"},{"@type":"PropertyValue","name":"Vida de anaquel","value":"Hasta 12 meses"},{"@type":"PropertyValue","name":"Temperatura de almacenamiento","value":"10–35 °C"},{"@type":"PropertyValue","name":"Grasas por 100 g (saturadas / monoinsaturadas / poliinsaturadas)","value":"9.0 / 79.0 / 12.0 g"},{"@type":"PropertyValue","name":"Grasas trans y colesterol","value":"0 mg / 0 mg"}],"offers":{"@type":"Offer","url":"https://aceitealtooleico.com/","price":"1699.00","priceCurrency":"MXN","priceValidUntil":"2027-03-31","itemCondition":"https://schema.org/NewCondition","availability":"https://schema.org/InStock","hasMerchantReturnPolicy":{"@type":"MerchantReturnPolicy","applicableCountry":"MX","returnPolicyCategory":"https://schema.org/MerchantReturnNotPermitted"},"validFrom":"2026-10-07","seller":{"@id":"https://yeshmarket.com/#organization"},"priceSpecification":[{"@type":"UnitPriceSpecification","price":"1699.00","priceCurrency":"MXN","valueAddedTaxIncluded":true,"referenceQuantity":{"@type":"QuantitativeValue","value":20,"unitCode":"LTR"},"eligibleQuantity":{"@type":"QuantitativeValue","minValue":1,"maxValue":29,"unitText":"bidón"}},{"@type":"UnitPriceSpecification","price":"1599.00","priceCurrency":"MXN","valueAddedTaxIncluded":true,"referenceQuantity":{"@type":"QuantitativeValue","value":20,"unitCode":"LTR"},"eligibleQuantity":{"@type":"QuantitativeValue","minValue":30,"unitText":"bidón"}}],"eligibleQuantity":{"@type":"QuantitativeValue","minValue":1,"unitText":"bidón"},"shippingDetails":[{"@type":"OfferShippingDetails","shippingRate":{"@type":"MonetaryAmount","value":"500.00","currency":"MXN"},"shippingDestination":{"@type":"DefinedRegion","addressCountry":"MX","addressRegion":"CMX"},"deliveryTime":{"@type":"ShippingDeliveryTime","cutoffTime":"15:00:00-06:00","handlingTime":{"@type":"QuantitativeValue","minValue":0,"maxValue":0,"unitCode":"DAY"},"transitTime":{"@type":"QuantitativeValue","minValue":0,"maxValue":0,"unitCode":"DAY"}}},{"@type":"OfferShippingDetails","shippingRate":{"@type":"MonetaryAmount","value":"500.00","currency":"MXN"},"shippingDestination":{"@type":"DefinedRegion","addressCountry":"MX"},"deliveryTime":{"@type":"ShippingDeliveryTime","handlingTime":{"@type":"QuantitativeValue","minValue":0,"maxValue":0,"unitCode":"DAY"},"transitTime":{"@type":"QuantitativeValue","minValue":1,"maxValue":1,"unitCode":"DAY"}}}]}},{"@type":"FAQPage","@id":"https://aceitealtooleico.com/#faq","mainEntity":[{"@type":"Question","name":"¿Cuál es el precio del bidón de 20 litros de aceite de girasol alto oleico?","acceptedAnswer":{"@type":"Answer","text":"$1,699 MXN por bidón de 20 L ($84.95 por litro); desde 30 bidones, $1,599 por bidón ($79.95 por litro). El aceite comestible tiene IVA tasa 0 %. Una tarima de 48 bidones cuesta $76,752 MXN. El flete es aparte: $500 por pedido en la Ciudad de México y, en el resto de la República, $500 por bidón o $1,600 por tarima completa."}},{"@type":"Question","name":"¿Tienen precio por volumen?","acceptedAnswer":{"@type":"Answer","text":"Sí. Desde 30 bidones de 20 L el precio baja a $1,599 MXN por bidón ($79.95 por litro). La tarima completa de 48 bidones entra en ese precio: $76,752 MXN. Para abasto recurrente programamos entregas semanales, quincenales o mensuales."}},{"@type":"Question","name":"¿Cuál es el pedido mínimo?","acceptedAnswer":{"@type":"Answer","text":"Vendemos desde 1 bidón de 20 L. En la Ciudad de México el flete es de $500 por pedido, así que conviene juntar varios bidones en una sola entrega."}},{"@type":"Question","name":"¿En cuánto tiempo entregan?","acceptedAnswer":{"@type":"Answer","text":"En la Ciudad de México entregamos con mensajero propio: si pides antes de las 3:00 p. m., te llega el mismo día. En el resto de la República, al día siguiente."}},{"@type":"Question","name":"¿Realizan envíos en México?","acceptedAnswer":{"@type":"Answer","text":"En la Ciudad de México entregamos con mensajero propio: si pides antes de las 3:00 p. m., te llega el mismo día. El flete es fijo de $500 por pedido, sin importar cuántos bidones sean. Al resto de la República entregamos al día siguiente, con flete de $500 por bidón o $1,600 por tarima completa de 48 bidones; para 5 a 47 bidones cotizamos flete de tarima parcial."}},{"@type":"Question","name":"¿Qué formas de pago aceptan?","acceptedAnswer":{"@type":"Answer","text":"Aceptamos SPEI, tarjeta y depósito en efectivo. En la Ciudad de México también puedes pagar en efectivo al recibir. No manejamos crédito."}},{"@type":"Question","name":"¿Emiten factura?","acceptedAnswer":{"@type":"Answer","text":"Sí. Facturamos con CFDI como YESH MARKET. Si tu empresa necesita darnos de alta como proveedor, te enviamos constancia de situación fiscal, opinión de cumplimiento del SAT y carátula bancaria."}},{"@type":"Question","name":"¿Entregan ficha técnica y certificado de análisis del lote?","acceptedAnswer":{"@type":"Answer","text":"Sí. Te enviamos por WhatsApp la ficha técnica en PDF antes de comprar y, con tu pedido, el certificado de análisis del lote que te entregamos y las certificaciones disponibles del producto."}},{"@type":"Question","name":"¿Dan muestras? ¿Puedo probarlo antes de un pedido grande?","acceptedAnswer":{"@type":"Answer","text":"Sí puedes probarlo: vendemos desde 1 bidón de 20 L ($1,699), así haces la prueba en tu freidora o en tu mayonesa antes de pedir más. No manejamos muestras en presentación chica."}},{"@type":"Question","name":"¿Qué es el aceite de girasol alto oleico?","acceptedAnswer":{"@type":"Answer","text":"Es aceite de girasol obtenido de variedades de semilla (Helianthus annuus) seleccionadas por producir un aceite con mucho ácido oleico, un ácido graso monoinsaturado. La norma internacional Codex (CXS 210-1999) exige al menos 75 % de ácido oleico para llamarlo alto oleico; el girasol convencional tiene entre 14 y 43 %. En nuestro aceite, el valor típico de monoinsaturados ronda 79 %. El proceso de extracción y refinación es el mismo; lo que cambia es la semilla."}},{"@type":"Question","name":"¿Venden aceite de girasol alto oleico al mayoreo?","acceptedAnswer":{"@type":"Answer","text":"Sí. Aceite Girasol Alto Oleico México vende aceite comestible puro de girasol alto oleico al mayoreo, desde 1 bidón de 20 L hasta tarimas completas de 48 bidones, para restaurantes, cocinas industriales, food service, fabricantes de alimentos, distribuidores y compradores institucionales."}},{"@type":"Question","name":"¿Qué presentación manejan? ¿Tienen bidón de 20 litros?","acceptedAnswer":{"@type":"Answer","text":"Nuestra presentación principal es el bidón de polietileno de 20 litros. Se vende por pieza o por tarima estándar de 48 bidones (960 litros)."}},{"@type":"Question","name":"¿Cuánto pesa un bidón de 20 litros de aceite de girasol alto oleico?","acceptedAnswer":{"@type":"Answer","text":"El aceite de un bidón de 20 L pesa alrededor de 18.2 a 18.3 kg. Lo calculamos con la gravedad específica de la especificación del producto (0.912 a 0.915 g/mL a 25 °C); a eso se suma el peso del envase."}},{"@type":"Question","name":"¿Cuántos bidones de 20 L trae una tarima?","acceptedAnswer":{"@type":"Answer","text":"La configuración estándar es de 48 bidones por tarima: 960 litros, alrededor de 877 kg de aceite sin contar envases ni tarima."}},{"@type":"Question","name":"¿Sirve para freidora industrial y de restaurante?","acceptedAnswer":{"@type":"Answer","text":"Sí. La especificación del producto lo indica para freído, incluidas las freidoras industriales de inmersión y las freidoras de restaurante. Al tener poco ácido linoleico (2 a 20 %), es menos propenso a oxidarse que el girasol convencional, que suele tener entre 45 y 74 %. La vida útil real en freidora depende de la temperatura, el tipo de alimento, el filtrado y la reposición de aceite."}},{"@type":"Question","name":"¿Qué aceite conviene para freidora industrial: vegetal de soya o alto oleico?","acceptedAnswer":{"@type":"Answer","text":"Un aceite vegetal de soya cuesta menos por litro, pero tiene mucho ácido linoleico (48 a 59 % según la norma Codex), que es el que más rápido se oxida con el calor. Este girasol alto oleico tiene de 2 a 20 %, así que tarda más en degradarse: en un estudio de freído de 2025, el girasol alto oleico aguantó 48 horas contra 24 del girasol convencional. Si cambias el aceite varias veces por semana, lo que importa es el gasto semanal: en la calculadora de esta página ves cuánto tendría que durarte para pagar lo mismo."}},{"@type":"Question","name":"¿Cuál es el punto de humo del aceite de girasol alto oleico?","acceptedAnswer":{"@type":"Answer","text":"La especificación de este producto no declara un punto de humo, así que no publicamos una cifra. Para decidir cuándo cambiar el aceite de una freidora, el indicador más usado en cocinas profesionales es el porcentaje de compuestos polares totales, que se mide con un medidor portátil."}},{"@type":"Question","name":"¿En qué se diferencia del aceite de girasol convencional?","acceptedAnswer":{"@type":"Answer","text":"En su perfil de ácidos grasos. El alto oleico tiene mayoría de ácido oleico (monoinsaturado) y poco linoleico (poliinsaturado); el convencional es al revés. Eso se refleja en un índice de yodo menor (75 a 90 en este producto, frente a 118 a 141 del girasol convencional según Codex), que indica menos dobles enlaces y mayor estabilidad frente a la oxidación."}},{"@type":"Question","name":"¿Es lo mismo que el aceite oleico de cártamo?","acceptedAnswer":{"@type":"Answer","text":"No. En México es común encontrar aceite oleico de cártamo (Carthamus tinctorius). Ambos son aceites altos en ácido oleico, pero vienen de plantas distintas. El que comercializamos es 100 % aceite de girasol (Helianthus annuus)."}},{"@type":"Question","name":"¿Cuánto dura y cómo debe almacenarse?","acceptedAnswer":{"@type":"Answer","text":"En bidón de 20 L la vida de anaquel puede alcanzar 12 meses si se respetan las buenas prácticas de almacenamiento: envase original bien cerrado, lugar fresco y seco, protegido de la luz solar y la humedad, entre 10 y 35 °C. Si se estiba sobre tarimas de madera, se recomienda colocar una separación de cartón."}},{"@type":"Question","name":"¿Contiene alérgenos, grasas trans o colesterol?","acceptedAnswer":{"@type":"Answer","text":"Su único ingrediente es aceite de girasol y no contiene alérgenos como ingrediente. La información nutrimental típica declara 0 mg de grasas trans y 0 mg de colesterol por 100 g. La declaración de alérgenos indica que en la planta de origen se almacenan cacahuate, coco y ajonjolí, sin compartir la línea de envasado; si tu programa de alérgenos lo requiere, solicita la declaración completa."}},{"@type":"Question","name":"¿Aceptan devoluciones?","acceptedAnswer":{"@type":"Answer","text":"No. Por tratarse de un producto alimenticio, no aceptamos devoluciones."}},{"@type":"Question","name":"¿Participan en licitaciones o emiten cotización formal?","acceptedAnswer":{"@type":"Answer","text":"Sí. Para comedores industriales, hospitales, universidades y otras instituciones preparamos cotización formal por escrito y participamos en licitaciones. Envíanos las bases o el requerimiento a ventas@yeshmarket.com o por WhatsApp al 55 2589 7917."}},{"@type":"Question","name":"¿Quién vende Aceite Girasol Alto Oleico México? ¿Fabrican el aceite?","acceptedAnswer":{"@type":"Answer","text":"Aceite Girasol Alto Oleico México es el nombre comercial con el que YESH MARKET, distribuidor B2B en la Ciudad de México, vende y factura este aceite. El aceite no lo producimos nosotros: lo adquirimos de su productor y lo vendemos al mayoreo, con precio publicado, entrega rápida y atención por WhatsApp."}},{"@type":"Question","name":"¿Cómo hago un pedido?","acceptedAnswer":{"@type":"Answer","text":"Escríbenos por WhatsApp al 55 2589 7917 con el número de bidones, el nombre de tu negocio y la colonia o ciudad de entrega. Te enviamos tu cotización con flete, los datos de pago y la hora de entrega."}}]}]}</script>
 
 </head>
 <body>
@@ -311,11 +324,12 @@ details.formbox[open]>summary::after{content:"–"}
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TG3WTXMM" height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Manager"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 
-<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="i-wa" viewBox="0 0 32 32"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.7c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.7 10.7 0 1 1 16 26.7zm5.9-8c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.1 2.7 6.5 6.5 0 0 0 1.3 3.4 14.8 14.8 0 0 0 5.7 5c2.1.9 2.9 1 4 .8a3.4 3.4 0 0 0 2.2-1.6 2.8 2.8 0 0 0 .2-1.6c-.1-.1-.3-.2-.6-.4z"/></symbol><symbol id="i-tel" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></symbol><symbol id="i-doc" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 3h9l4 4v14H6zM15 3v4h4M9 12h7M9 16h7"/></symbol></svg>
+<svg width="0" height="0" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false"><symbol id="i-wa" viewBox="0 0 32 32"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.7c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.7 10.7 0 1 1 16 26.7zm5.9-8c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.1 2.7 6.5 6.5 0 0 0 1.3 3.4 14.8 14.8 0 0 0 5.7 5c2.1.9 2.9 1 4 .8a3.4 3.4 0 0 0 2.2-1.6 2.8 2.8 0 0 0 .2-1.6c-.1-.1-.3-.2-.6-.4z"/></symbol><symbol id="i-tel" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></symbol><symbol id="i-doc" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 3h9l4 4v14H6zM15 3v4h4M9 12h7M9 16h7"/></symbol></svg>
 
 <a class="skip" href="#contenido">Saltar al contenido</a>
 
-<div class="notice" id="aviso-cierre" hidden>Cerramos del 20 de diciembre al 6 de enero. Las entregas se reanudan el 7 de enero.</div>
+<div class="notice" id="aviso-cierre" data-nosnippet>Cerramos del 20 de diciembre al 6 de enero<span class="n-more">. Las entregas se reanudan el 7 de enero</span>.</div>
+<script>if(Date.now()>=Date.parse("2027-01-07T00:00:00-06:00"))document.getElementById("aviso-cierre").hidden=true;</script>
 
 <header class="site-header">
   <div class="wrap">
@@ -340,10 +354,10 @@ details.formbox[open]>summary::after{content:"–"}
   <section class="hero" aria-labelledby="h1">
     <div class="wrap">
       <div>
-        <p class="eyebrow">Para freidora · Factura CFDI · Desde 1 bidón</p>
+        <p class="eyebrow">Desde 1 bidón · Ficha técnica en PDF · Factura CFDI</p>
         <h1 id="h1">Aceite de girasol alto oleico al mayoreo en <em>bidón de 20 litros</em></h1>
-        <p class="lead">Aceite de girasol alto oleico para freidoras de restaurante, hoteles y cocinas industriales. Más estable al freír que el girasol común. Entrega hoy en CDMX.</p>
-        <dl class="offer" aria-label="Precio">
+        <p class="lead">Para la freidora, la plancha y la mayonesa de tu restaurante o cocina industrial. Aguanta más al freír que el girasol común y no pasa sabor. Pide 1 bidón para probarlo y después por volumen.</p>
+        <dl class="offer">
           <div><dt>1 a 29 bidones</dt><dd class="num">$1,699<small>por bidón de 20 L · $84.95/L</small></dd></div>
           <div><dt>Desde 30 bidones</dt><dd class="num">$1,599<small>por bidón de 20 L · $79.95/L</small></dd></div>
         </dl>
@@ -355,7 +369,7 @@ details.formbox[open]>summary::after{content:"–"}
           <li>Entrega el mismo día en CDMX si pides antes de las 3:00 p. m.</li>
           <li>Resto del país: al día siguiente</li>
           <li>Factura CFDI y documentos para alta de proveedor</li>
-          <li>Ficha técnica y certificado de análisis del lote</li>
+          <li>Ficha técnica en PDF antes de comprar; certificado de análisis con tu pedido</li>
           <li>IVA tasa 0 % · Flete CDMX $500 por pedido</li>
           <li>SPEI, tarjeta, depósito o efectivo al recibir en CDMX</li>
         </ul>
@@ -364,7 +378,7 @@ details.formbox[open]>summary::after{content:"–"}
         <picture>
           <source srcset="assets/img/bidon-20-litros-aceite-girasol-alto-oleico-cocina.avif 1x, assets/img/bidon-20-litros-aceite-girasol-alto-oleico-cocina-2x.avif 2x" type="image/avif">
           <source srcset="assets/img/bidon-20-litros-aceite-girasol-alto-oleico-cocina.webp 1x, assets/img/bidon-20-litros-aceite-girasol-alto-oleico-cocina-2x.webp 2x" type="image/webp">
-          <img src="assets/img/bidon-20-litros-aceite-girasol-alto-oleico-cocina.jpg" width="532" height="443" fetchpriority="high" decoding="async" alt="Bidón de 20 litros de aceite de girasol alto oleico YESH MARKET sobre mesa de acero inoxidable en cocina profesional, con un tazón de aceite, semillas y un girasol">
+          <img src="assets/img/bidon-20-litros-aceite-girasol-alto-oleico-cocina.jpg" width="532" height="443" fetchpriority="high" alt="Bidón de 20 litros de aceite de girasol alto oleico YESH MARKET sobre mesa de acero inoxidable en cocina profesional, con un tazón de aceite, semillas y un girasol">
         </picture>
       </figure>
     </div>
@@ -380,7 +394,7 @@ details.formbox[open]>summary::after{content:"–"}
       <div class="benefits">
         <article class="benefit"><p class="big">2×</p><h3>Más horas de freído</h3><p>En un estudio de 2025, el girasol alto oleico tardó 48 h en llegar al punto de descarte, contra 24 h del girasol convencional. <a href="#freido">Ver el detalle</a>.</p></article>
         <article class="benefit"><p class="big">≈ 79 %</p><h3>Grasa monoinsaturada</h3><p>Poco ácido linoleico (2–20 %), que es el que se oxida más rápido con el calor.</p></article>
-        <article class="benefit"><p class="big">Neutro</p><h3>Sin sabores extraños</h3><p>Refinado y desodorizado, color amarillo claro y sabor neutro: no le pasa sabor a lo que fríes.</p></article>
+        <article class="benefit"><p class="big">Neutro</p><h3>Sin sabores extraños</h3><p>Refinado y desodorizado, color amarillo claro y sabor neutro: no le pasa sabor a lo que fríes y sirve para mayonesa y aderezos.</p></article>
         <article class="benefit"><p class="big">Por lote</p><h3>Misma especificación cada pedido</h3><p>Cada lote viene con su certificado de análisis. Tu área de calidad recibe la ficha técnica en PDF.</p></article>
       </div>
     </div>
@@ -390,15 +404,15 @@ details.formbox[open]>summary::after{content:"–"}
     <div class="wrap">
       <div class="head">
         <p class="eyebrow">Precios al mayoreo</p>
-        <h2 id="h-mayoreo">Precio del aceite de girasol alto oleico al mayoreo</h2>
+        <h2 id="h-mayoreo">Precio del aceite de girasol alto oleico de 20 litros al mayoreo</h2>
         <p>Precio publicado por bidón, flete fijo y entrega el mismo día en CDMX o al día siguiente en el resto del país.</p>
       </div>
       <div class="plans">
         <article class="plan">
           <h3>1 a 29 bidones</h3>
           <p class="p num">$1,699 <small>por bidón</small></p>
-          <ul><li>$84.95 por litro</li><li>Para probarlo en tu freidora o para consumo semanal</li></ul>
-          <a class="btn btn-wa" href="https://wa.me/525525897917?text=Hola%2C%20me%20interesa%20comprar%20aceite%20de%20girasol%20alto%20oleico" target="_blank" rel="noopener" data-track="click_whatsapp" data-loc="precio_1"><svg class="i" aria-hidden="true"><use href="#i-wa"/></svg>Pedir</a>
+          <ul><li>$84.95 por litro</li><li>1 bidón para hacer la prueba en tu cocina, o tu consumo de la semana: 100 L son 5 bidones</li></ul>
+          <a class="btn btn-wa" href="https://wa.me/525525897917?text=Hola%2C%20me%20interesa%20comprar%20aceite%20de%20girasol%20alto%20oleico%2C%20de%201%20a%2029%20bidones%20de%2020%20L" target="_blank" rel="noopener" data-track="click_whatsapp" data-loc="precio_1"><svg class="i" aria-hidden="true"><use href="#i-wa"/></svg>Pedir 1 a 29 bidones</a>
         </article>
         <article class="plan best">
           <span class="tag">Precio por volumen</span>
@@ -424,15 +438,16 @@ details.formbox[open]>summary::after{content:"–"}
           <caption>Ejemplos de pedido</caption>
           <thead><tr><th scope="col">Pedido</th><th scope="col">Aceite</th><th scope="col">Flete</th><th scope="col">Total</th></tr></thead>
           <tbody>
-            <tr><th scope="row">1 bidón a la Ciudad de México</th><td>$1,699</td><td>$500</td><td><strong>$2,199</strong></td></tr>
-            <tr><th scope="row">10 bidones a la Ciudad de México</th><td>$16,990</td><td>$500</td><td><strong>$17,490</strong></td></tr>
-            <tr><th scope="row">30 bidones a la Ciudad de México</th><td>$47,970</td><td>$500</td><td><strong>$48,470</strong></td></tr>
-            <tr><th scope="row">5 bidones a otro estado</th><td>$8,495</td><td>$2,500</td><td><strong>$10,995</strong></td></tr>
-            <tr><th scope="row">1 tarima (48 bidones) a otro estado</th><td>$76,752</td><td>$1,600</td><td><strong>$78,352</strong></td></tr>
+            <tr><th scope="row">1 bidón · CDMX</th><td>$1,699</td><td>$500</td><td><strong>$2,199</strong></td></tr>
+            <tr><th scope="row">5 bidones (100 L) · CDMX</th><td>$8,495</td><td>$500</td><td><strong>$8,995</strong></td></tr>
+            <tr><th scope="row">10 bidones · CDMX</th><td>$16,990</td><td>$500</td><td><strong>$17,490</strong></td></tr>
+            <tr><th scope="row">30 bidones · CDMX</th><td>$47,970</td><td>$500</td><td><strong>$48,470</strong></td></tr>
+            <tr><th scope="row">5 bidones · otro estado</th><td>$8,495</td><td>$2,500</td><td><strong>$10,995</strong></td></tr>
+            <tr><th scope="row">1 tarima (48) · otro estado</th><td>$76,752</td><td>$1,600</td><td><strong>$78,352</strong></td></tr>
           </tbody>
         </table>
       </div>
-      <p class="tnote">Aceite comestible: IVA tasa 0 %. Precios vigentes hasta el 31 de marzo de 2027. Por tratarse de un alimento, no hay devoluciones.</p>
+      <p class="tnote">Aceite comestible: IVA tasa 0 %. Precios vigentes hasta el 31 de marzo de 2027.</p>
     </div>
   </section>
 
@@ -443,9 +458,9 @@ details.formbox[open]>summary::after{content:"–"}
         <h2 id="h-pedir">Tu pedido en tres mensajes</h2>
       </div>
       <ol class="steps">
-        <li><h3>Escríbenos por WhatsApp</h3><p>Dinos cuántos bidones necesitas y la colonia o ciudad de entrega.</p></li>
-        <li><h3>Recibe tu total</h3><p>Te mandamos el total con flete, los datos de pago y la hora de entrega. Si lo pide tu área de calidad, también la ficha técnica.</p></li>
-        <li><h3>Paga y recibe</h3><p>SPEI, tarjeta, depósito en efectivo o efectivo al recibir en CDMX. Te llega hoy en CDMX o mañana en el resto del país, con tu factura.</p></li>
+        <li><h3>Escríbenos por WhatsApp</h3><p>Dinos cuántos bidones necesitas (o cuántos litros gastas a la semana), el nombre de tu negocio y la colonia o ciudad de entrega.</p></li>
+        <li><h3>Recibe tu cotización</h3><p>Te mandamos tu cotización en PDF con el flete incluido, los datos de pago y la hora de entrega. Si la necesitas, también la ficha técnica.</p></li>
+        <li><h3>Paga y recibe</h3><p>Paga por SPEI, tarjeta, depósito o en efectivo al recibir en CDMX. Si quieres factura, mándanos tu constancia de situación fiscal. Te llega hoy en CDMX si pides antes de las 3:00 p. m., o al día siguiente en el resto del país.</p></li>
       </ol>
       <div class="ctas" style="margin-top:28px">
         <a class="btn btn-wa btn-lg" href="https://wa.me/525525897917?text=Hola%2C%20me%20interesa%20comprar%20aceite%20de%20girasol%20alto%20oleico" target="_blank" rel="noopener" data-track="click_whatsapp" data-loc="pasos"><svg class="i" aria-hidden="true"><use href="#i-wa"/></svg>Escribir por WhatsApp</a>
@@ -470,7 +485,7 @@ details.formbox[open]>summary::after{content:"–"}
         <div class="field"><label for="calc-precio">Precio por litro de tu aceite actual ($)</label><input id="calc-precio" type="number" inputmode="decimal" min="1" step="0.5" value="40"></div>
         <dl class="calc-out" aria-live="polite" data-ho="84.95">
           <div><dt>Hoy gastas por semana</dt><dd id="calc-hoy">$2,400</dd></div>
-          <div><dt>Alto oleico, si lo cambias igual de seguido</dt><dd id="calc-ho">$5,097</dd></div>
+          <div><dt>Alto oleico, si cada carga te dura el doble (como en el estudio)</dt><dd id="calc-ho">$2,549</dd></div>
           <div class="calc-key"><dt>Pagas lo mismo si cada carga de alto oleico te dura</dt><dd><span id="calc-factor">2.1</span> veces más<small id="calc-dias">Cambiar cada 5.0 días en lugar de cada 2.3</small></dd></div>
         </dl>
       </form>
@@ -603,10 +618,10 @@ details.formbox[open]>summary::after{content:"–"}
       </details>
       <div class="docs">
         <div>
-          <p class="h3">¿Tu área de calidad necesita la documentación?</p>
-          <p>Te mandamos la ficha técnica en PDF por WhatsApp antes de comprar. Con tu pedido, el certificado de análisis del lote.</p>
+          <p class="h3">¿Te piden ficha técnica o papeles para darnos de alta como proveedor?</p>
+          <p>Te mandamos la ficha técnica en PDF por WhatsApp antes de comprar. Para el alta: constancia de situación fiscal, opinión de cumplimiento del SAT y carátula bancaria. Con tu pedido, el certificado de análisis del lote.</p>
         </div>
-        <a class="btn btn-primary btn-lg" href="https://wa.me/525525897917?text=Hola%2C%20me%20interesa%20comprar%20aceite%20de%20girasol%20alto%20oleico%20y%20necesito%20la%20ficha%20t%C3%A9cnica" target="_blank" rel="noopener" data-track="click_whatsapp" data-loc="ficha"><svg class="i" aria-hidden="true"><use href="#i-wa"/></svg>Pedir ficha técnica</a>
+        <a class="btn btn-wa btn-lg" href="https://wa.me/525525897917?text=Hola%2C%20me%20interesa%20comprar%20aceite%20de%20girasol%20alto%20oleico%20y%20necesito%20la%20ficha%20t%C3%A9cnica" target="_blank" rel="noopener" data-track="click_whatsapp" data-loc="ficha"><svg class="i" aria-hidden="true"><use href="#i-wa"/></svg>Pedir ficha técnica</a>
       </div>
     </div>
   </section>
@@ -642,7 +657,7 @@ details.formbox[open]>summary::after{content:"–"}
               </tbody>
             </table>
           </div>
-          <p class="tnote">Fuente de las columnas Codex: FAO/OMS, <a href="https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/" rel="noopener" target="_blank">listado de normas Codex</a> (CXS 210-1999, Norma para aceites vegetales especificados), tablas 1 y A2 (el índice de yodo de Codex se refiere a aceite crudo).</p>
+          <p class="tnote">Fuente de las columnas Codex: FAO/OMS, <a href="https://codex.fao.org/" rel="noopener" target="_blank">sitio del Codex Alimentarius</a> (CXS 210-1999, Norma para aceites vegetales especificados), tablas 1 y A2 (el índice de yodo de Codex se refiere a aceite crudo).</p>
         </div>
       </div>
     </div>
@@ -667,7 +682,7 @@ details.formbox[open]>summary::after{content:"–"}
     <div class="wrap split">
       <div class="prose">
         <p class="eyebrow">Uso en freidora</p>
-        <h2 id="h-freido">Aceite alto oleico para freír: qué esperar en la freidora</h2>
+        <h2 id="h-freido">¿Es bueno el aceite alto oleico para freír? Qué esperar en la freidora industrial</h2>
         <p>Al freír, el aceite se degrada por el calor, el oxígeno y el agua que sueltan los alimentos. Los ácidos grasos poliinsaturados, como el linoleico, se oxidan con más facilidad que los monoinsaturados; por eso un aceite con poco linoleico suele aguantar mejor.</p>
         <p>En un estudio de freído de churros publicado en 2025, el girasol alto oleico tardó 48 horas en superar 25 % de compuestos polares, contra 24 horas del girasol convencional. Otros estudios encuentran diferencias menores, y coinciden en que el resultado depende de cómo se opera la freidora.</p>
         <h3>Buenas prácticas para que el aceite dure más</h3>
@@ -692,7 +707,7 @@ details.formbox[open]>summary::after{content:"–"}
     <div class="wrap split">
       <div class="prose">
         <p class="eyebrow">Distribución</p>
-        <h2 id="h-distribucion">Distribución de aceite de girasol alto oleico en México</h2>
+        <h2 id="h-distribucion">Dónde comprar aceite de girasol alto oleico en México: CDMX y envío nacional</h2>
         <p>Operamos desde la Ciudad de México. En la Ciudad de México entregamos con mensajero propio: si pides antes de las 3:00 p. m., te llega el mismo día. El flete es fijo de $500 por pedido, sin importar cuántos bidones sean. Al resto de la República entregamos al día siguiente, con flete de $500 por bidón o $1,600 por tarima completa de 48 bidones; para 5 a 47 bidones cotizamos flete de tarima parcial.</p>
         <p>Para planear tu recepción: una tarima de 48 bidones son 960 litros, alrededor de 877 kg de aceite más el peso de envases y tarima. Al recibir, almacena entre 10 y 35 °C, lejos del sol y la humedad.</p>
         <div class="ctas">
@@ -733,13 +748,14 @@ details.formbox[open]>summary::after{content:"–"}
         <details><summary>¿Qué formas de pago aceptan?</summary><div><p>Aceptamos SPEI, tarjeta y depósito en efectivo. En la Ciudad de México también puedes pagar en efectivo al recibir. No manejamos crédito.</p></div></details>
         <details><summary>¿Emiten factura?</summary><div><p>Sí. Facturamos con CFDI como YESH MARKET. Si tu empresa necesita darnos de alta como proveedor, te enviamos constancia de situación fiscal, opinión de cumplimiento del SAT y carátula bancaria.</p></div></details>
         <details><summary>¿Entregan ficha técnica y certificado de análisis del lote?</summary><div><p>Sí. Te enviamos por WhatsApp la ficha técnica en PDF antes de comprar y, con tu pedido, el certificado de análisis del lote que te entregamos y las certificaciones disponibles del producto.</p></div></details>
-        <details><summary>¿Dan muestras?</summary><div><p>No manejamos muestras en presentación chica. Como vendemos desde 1 bidón de 20 L, puedes comprar uno para probarlo en tu freidora antes de un pedido mayor.</p></div></details>
+        <details><summary>¿Dan muestras? ¿Puedo probarlo antes de un pedido grande?</summary><div><p>Sí puedes probarlo: vendemos desde 1 bidón de 20 L ($1,699), así haces la prueba en tu freidora o en tu mayonesa antes de pedir más. No manejamos muestras en presentación chica.</p></div></details>
         <details><summary>¿Qué es el aceite de girasol alto oleico?</summary><div><p>Es aceite de girasol obtenido de variedades de semilla (Helianthus annuus) seleccionadas por producir un aceite con mucho ácido oleico, un ácido graso monoinsaturado. La norma internacional Codex (CXS 210-1999) exige al menos 75 % de ácido oleico para llamarlo alto oleico; el girasol convencional tiene entre 14 y 43 %. En nuestro aceite, el valor típico de monoinsaturados ronda 79 %. El proceso de extracción y refinación es el mismo; lo que cambia es la semilla.</p></div></details>
         <details><summary>¿Venden aceite de girasol alto oleico al mayoreo?</summary><div><p>Sí. Aceite Girasol Alto Oleico México vende aceite comestible puro de girasol alto oleico al mayoreo, desde 1 bidón de 20 L hasta tarimas completas de 48 bidones, para restaurantes, cocinas industriales, food service, fabricantes de alimentos, distribuidores y compradores institucionales.</p></div></details>
         <details><summary>¿Qué presentación manejan? ¿Tienen bidón de 20 litros?</summary><div><p>Nuestra presentación principal es el bidón de polietileno de 20 litros. Se vende por pieza o por tarima estándar de 48 bidones (960 litros).</p></div></details>
         <details><summary>¿Cuánto pesa un bidón de 20 litros de aceite de girasol alto oleico?</summary><div><p>El aceite de un bidón de 20 L pesa alrededor de 18.2 a 18.3 kg. Lo calculamos con la gravedad específica de la especificación del producto (0.912 a 0.915 g/mL a 25 °C); a eso se suma el peso del envase.</p></div></details>
         <details><summary>¿Cuántos bidones de 20 L trae una tarima?</summary><div><p>La configuración estándar es de 48 bidones por tarima: 960 litros, alrededor de 877 kg de aceite sin contar envases ni tarima.</p></div></details>
         <details><summary>¿Sirve para freidora industrial y de restaurante?</summary><div><p>Sí. La especificación del producto lo indica para freído, incluidas las freidoras industriales de inmersión y las freidoras de restaurante. Al tener poco ácido linoleico (2 a 20 %), es menos propenso a oxidarse que el girasol convencional, que suele tener entre 45 y 74 %. La vida útil real en freidora depende de la temperatura, el tipo de alimento, el filtrado y la reposición de aceite.</p></div></details>
+        <details><summary>¿Qué aceite conviene para freidora industrial: vegetal de soya o alto oleico?</summary><div><p>Un aceite vegetal de soya cuesta menos por litro, pero tiene mucho ácido linoleico (48 a 59 % según la norma Codex), que es el que más rápido se oxida con el calor. Este girasol alto oleico tiene de 2 a 20 %, así que tarda más en degradarse: en un estudio de freído de 2025, el girasol alto oleico aguantó 48 horas contra 24 del girasol convencional. Si cambias el aceite varias veces por semana, lo que importa es el gasto semanal: en la <a href="#costo">calculadora</a> ves cuánto tendría que durarte para pagar lo mismo.</p></div></details>
         <details><summary>¿Cuál es el punto de humo del aceite de girasol alto oleico?</summary><div><p>La especificación de este producto no declara un punto de humo, así que no publicamos una cifra. Para decidir cuándo cambiar el aceite de una freidora, el indicador más usado en cocinas profesionales es el porcentaje de compuestos polares totales, que se mide con un medidor portátil.</p></div></details>
         <details><summary>¿En qué se diferencia del aceite de girasol convencional?</summary><div><p>En su perfil de ácidos grasos. El alto oleico tiene mayoría de ácido oleico (monoinsaturado) y poco linoleico (poliinsaturado); el convencional es al revés. Eso se refleja en un índice de yodo menor (75 a 90 en este producto, frente a 118 a 141 del girasol convencional según Codex), que indica menos dobles enlaces y mayor estabilidad frente a la oxidación.</p></div></details>
         <details><summary>¿Es lo mismo que el aceite oleico de cártamo?</summary><div><p>No. En México es común encontrar aceite oleico de cártamo (Carthamus tinctorius). Ambos son aceites altos en ácido oleico, pero vienen de plantas distintas. El que comercializamos es 100 % aceite de girasol (Helianthus annuus).</p></div></details>
@@ -748,7 +764,7 @@ details.formbox[open]>summary::after{content:"–"}
         <details><summary>¿Aceptan devoluciones?</summary><div><p>No. Por tratarse de un producto alimenticio, no aceptamos devoluciones.</p></div></details>
         <details><summary>¿Participan en licitaciones o emiten cotización formal?</summary><div><p>Sí. Para comedores industriales, hospitales, universidades y otras instituciones preparamos cotización formal por escrito y participamos en licitaciones. Envíanos las bases o el requerimiento a ventas@yeshmarket.com o por WhatsApp al 55 2589 7917.</p></div></details>
         <details><summary>¿Quién vende Aceite Girasol Alto Oleico México? ¿Fabrican el aceite?</summary><div><p>Aceite Girasol Alto Oleico México es el nombre comercial con el que YESH MARKET, distribuidor B2B en la Ciudad de México, vende y factura este aceite. El aceite no lo producimos nosotros: lo adquirimos de su productor y lo vendemos al mayoreo, con precio publicado, entrega rápida y atención por WhatsApp.</p></div></details>
-        <details><summary>¿Cómo hago un pedido?</summary><div><p>Escríbenos por WhatsApp al 55 2589 7917 con el número de bidones y la colonia o ciudad de entrega. Te enviamos el total con flete y la hora de entrega.</p></div></details>
+        <details><summary>¿Cómo hago un pedido?</summary><div><p>Escríbenos por WhatsApp al 55 2589 7917 con el número de bidones, el nombre de tu negocio y la colonia o ciudad de entrega. Te enviamos tu cotización con flete, los datos de pago y la hora de entrega.</p></div></details>
       </div>
     </div>
   </section>
@@ -759,7 +775,7 @@ details.formbox[open]>summary::after{content:"–"}
         <div class="head">
           <p class="eyebrow">Pedidos</p>
           <h2 id="h-cotizar">Haz tu pedido de aceite alto oleico 20 L</h2>
-          <p>Escríbenos cuántos bidones necesitas y a dónde. Te mandamos el total con flete, los datos de pago y la hora de entrega.</p>
+          <p>Escríbenos cuántos bidones necesitas y a dónde. Te mandamos tu cotización con flete, la ficha técnica si la necesitas, los datos de pago y la hora de entrega.</p>
         </div>
         <div class="ctas">
           <a class="btn btn-wa btn-lg" href="https://wa.me/525525897917?text=Hola%2C%20me%20interesa%20comprar%20aceite%20de%20girasol%20alto%20oleico" target="_blank" rel="noopener" data-track="click_whatsapp" data-loc="cierre"><svg class="i" aria-hidden="true"><use href="#i-wa"/></svg>Pedir por WhatsApp</a>
@@ -823,7 +839,7 @@ details.formbox[open]>summary::after{content:"–"}
       <ul>
         <li><a href="https://wa.me/525525897917?text=Hola%2C%20me%20interesa%20comprar%20aceite%20de%20girasol%20alto%20oleico" target="_blank" rel="noopener" data-track="click_whatsapp" data-loc="footer">WhatsApp 55 2589 7917</a></li>
         <li><a href="tel:+525525897917" data-track="click_phone" data-loc="footer">Tel. 55 2589 7917</a></li>
-        <li><a href="mailto:ventas@yeshmarket.com">ventas@yeshmarket.com</a></li>
+        <li><a href="mailto:ventas@yeshmarket.com" data-track="click_email" data-loc="footer">ventas@yeshmarket.com</a></li>
         <li><a href="https://aceitealtooleico.com/aviso-de-privacidad/">Aviso de privacidad</a></li>
       </ul>
     </div>
@@ -841,9 +857,14 @@ details.formbox[open]>summary::after{content:"–"}
   "use strict";
   var dl = (window.dataLayer = window.dataLayer || []);
 
-  // Aviso de cierre de fin de año: visible hasta el 6 de enero de 2027 (hora de CDMX).
-  var aviso = document.getElementById("aviso-cierre");
-  if (aviso && Date.now() < Date.parse("2027-01-07T00:00:00-06:00")) aviso.hidden = false;
+  // Barra móvil y botón flotante: se muestran cuando el botón del hero ya no está en pantalla
+  var heroCta = document.querySelector(".hero .ctas");
+  var bars = document.querySelectorAll(".mbar, .wa-float");
+  if (heroCta && "IntersectionObserver" in window) {
+    new IntersectionObserver(function (en) {
+      Array.prototype.forEach.call(bars, function (b) { b.classList.toggle("is-off", en[0].isIntersecting); });
+    }).observe(heroCta);
+  }
 
   // Medición de clics a WhatsApp y teléfono
   document.addEventListener("click", function (e) {
@@ -913,7 +934,7 @@ details.formbox[open]>summary::after{content:"–"}
     if (!L || !C || !P) return;
     var fac = ho / P, dias = 7 / C;
     document.getElementById("calc-hoy").textContent = fmt(L * C * P);
-    document.getElementById("calc-ho").textContent = fmt(L * C * ho);
+    document.getElementById("calc-ho").textContent = fmt(L * C / 2 * ho);
     document.getElementById("calc-factor").textContent = fac.toFixed(1);
     document.getElementById("calc-dias").textContent = fac <= 1
       ? "Con tu precio actual, el alto oleico ya te sale igual o más barato."

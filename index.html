@@ -72,9 +72,6 @@ strong,b{font-weight:600}
 .btn-lg{min-height:60px;font-size:1.15rem;padding-inline:1.6em}
 .ctas{display:flex;flex-wrap:wrap;gap:12px}
 
-/* Aviso temporal */
-.notice{background:var(--sun);color:var(--ink);font-size:.95rem;text-align:center;padding:10px var(--gutter);font-weight:600}
-@media (max-width:560px){.notice .n-more{display:none}}
 
 /* Header */
 .site-header{position:sticky;top:0;z-index:40;background:rgba(23,20,15,.97);color:var(--on-dark);border-bottom:1px solid var(--ink-3);backdrop-filter:saturate(1.2) blur(6px)}
@@ -328,8 +325,6 @@ details.formbox[open]>summary::after{content:"–"}
 
 <a class="skip" href="#contenido">Saltar al contenido</a>
 
-<div class="notice" id="aviso-cierre" data-nosnippet>Cerramos del 20 de diciembre al 6 de enero<span class="n-more">. Las entregas se reanudan el 7 de enero</span>.</div>
-<script>if(Date.now()>=Date.parse("2027-01-07T00:00:00-06:00"))document.getElementById("aviso-cierre").hidden=true;</script>
 
 <header class="site-header">
   <div class="wrap">

@@ -1,7 +1,7 @@
 {
   "site": "sc-domain:aceitealtooleico.com",
-  "start": "2026-09-14",
-  "end": "2026-12-12",
+  "start": "2026-09-20",
+  "end": "2026-12-18",
   "days": 90,
   "rows": {
     "queries": 33,
@@ -9,12 +9,12 @@
     "query_page": 33,
     "devices": 3,
     "countries": 21,
-    "daily": 68
+    "daily": 74
   },
   "totals": {
-    "clicks": 15,
-    "impressions": 524,
-    "ctr": 0.02862595419847328,
-    "position": 7.047709923664122
+    "clicks": 16,
+    "impressions": 560,
+    "ctr": 0.02857142857142857,
+    "position": 7.114285714285714
   }
 }
